@@ -34,7 +34,7 @@ jobs:
           uv run prek run -a || uv run prek run -a --show-diff-on-failure
       - name: Run tests
         run: uv run pytest --no-cov -x -q
-      - uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8.1.1
+      - uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
         with:
           # PAT scopes: contents, pull-requests, workflows
           token: ${{ secrets.AUTOUPDATE_TOKEN }}
